@@ -72,6 +72,15 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
         content:
           "AI-powered workplace productivity suite: smart email, meeting summaries, task planning, research, and chat.",
       },
+      { property: "og:title", content: "AI Workplace Productivity Assistant" },
+      { name: "twitter:title", content: "AI Workplace Productivity Assistant" },
+      { name: "description", content: "AI Workplace Assistant streamlines professional tasks with AI-powered email generation, meeting summarization, task planning, research, and chatbot support." },
+      { property: "og:description", content: "AI Workplace Assistant streamlines professional tasks with AI-powered email generation, meeting summarization, task planning, research, and chatbot support." },
+      { name: "twitter:description", content: "AI Workplace Assistant streamlines professional tasks with AI-powered email generation, meeting summarization, task planning, research, and chatbot support." },
+      { property: "og:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/26a6510a-14e7-440b-a937-baf6be9d9fc0/id-preview-c5781e7a--41ebbba3-ecb0-4991-93e2-244d94a828f6.lovable.app-1780041491464.png" },
+      { name: "twitter:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/26a6510a-14e7-440b-a937-baf6be9d9fc0/id-preview-c5781e7a--41ebbba3-ecb0-4991-93e2-244d94a828f6.lovable.app-1780041491464.png" },
+      { name: "twitter:card", content: "summary_large_image" },
+      { property: "og:type", content: "website" },
     ],
     links: [
       { rel: "stylesheet", href: appCss },
